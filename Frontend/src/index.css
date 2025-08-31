@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: custom global styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc; /* Tailwind's gray-50 */
+  color: #1f2937; /* Tailwind's gray-800 */
+}
+
+/* Optional button style overrides */
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Optional: card styling utility */
+.card {
+  @apply p-4 bg-white rounded-xl shadow-md;
+}
